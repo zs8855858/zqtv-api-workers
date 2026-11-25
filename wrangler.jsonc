@@ -1,0 +1,23 @@
+
+{
+  "name": "dispatch-zqtv-update",
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-23",
+
+  // cron 用 UTC 时间。"5 18 * * *" = UTC18:05 = 北京次日 02:05
+  // 想北京时间 10:00 跑就填 "0 2 * * *"
+  "triggers": { "crons": ["5 18 * * *"] },
+
+  // GITHUB_TOKEN 不要写这里，必须用 Secret 单独存
+  "vars": {
+    "GITHUB_OWNER": "zs8855858",
+    "GITHUB_REPO": "zqtv-api",
+    // 须为 .github/workflows/ 下真实存在的 yml 文件名，且含 on: workflow_dispatch
+    "GITHUB_WORKFLOW": "user_main.yml",
+    // zqtv-api 默认分支名；新仓库多为 main，老仓库可能 master，请核对
+    "GITHUB_REF": "main"
+  },
+
+  // 开启后可 npx wrangler tail 看日志
+  "observability": { "enabled": true }
+}
