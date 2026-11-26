@@ -15,7 +15,7 @@
     // 须为 .github/workflows/ 下真实存在的 yml 文件名，且含 on: workflow_dispatch
     "GITHUB_WORKFLOW": "user_main.yml",
     // zqtv-api 默认分支名；新仓库多为 main，老仓库可能 master，请核对
-    "GITHUB_REF": "main"
+    "GITHUB_REF": "master"
   },
 
   // 开启后可 npx wrangler tail 看日志
