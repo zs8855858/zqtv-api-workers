@@ -1,12 +1,11 @@
 
 {
-  "name": "dispatch-zqtv-update",
+  "name": "zqtv-api-workers",
   "main": "src/index.js",
   "compatibility_date": "2026-11-23",
 
   // cron 用 UTC 时间。"5 18 * * *" = UTC18:05 = 北京次日 02:05
   // 想北京时间 10:00 跑就填 "0 2 * * *"
-  "triggers": { "crons": [""] },
 
   // GITHUB_TOKEN 不要写这里，必须用 Secret 单独存
   "vars": {
